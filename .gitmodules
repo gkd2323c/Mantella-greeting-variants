@@ -1,0 +1,9 @@
+[submodule "Mantella"]
+	path = Mantella
+	url = https://github.com/art-from-the-machine/Mantella.git
+[submodule "Mantella-Spell"]
+	path = Mantella-Spell
+	url = https://github.com/art-from-the-machine/Mantella-Spell.git
+[submodule "mantella-vanilla-dialogue"]
+	path = mantella-vanilla-dialogue
+	url = https://github.com/mikastamm/mantella-vanilla-dialogue.git
